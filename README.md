@@ -39,6 +39,7 @@ java -cp bin app.Main
 ```
 
 ## Integrantes do Grupo
+- Henrique Nehring Von Glehn 252023320
+- João Rocha De Almeida 261043570
 - Paulo César Borges Damasceno 252024220
-- Nome Completo 2 (Matrícula)
-- Nome Completo 3 (Matrícula)
+- Luís Felipe Sousa França 251040677
