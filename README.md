@@ -17,6 +17,19 @@ Certifique-se de ter o JDK (Java 17+) instalado. Na pasta raiz do projeto (`Cont
 
 ### 1. Compilação
 ```bash
+javac -encoding UTF-8 -d bin src/excecoes/*.java src/modelo/*.java src/repositorio/*.java src/util/*.java src/servico/*.java src/app/*.java
+```
+
+### 2. Execução
+```bash
+java -cp bin app.Main
+```
+
+
+Certifique-se de ter o JDK (Java 17+) instalado. Na pasta raiz do projeto (`ControleGastos/`), execute:
+
+### 1. Compilação
+```bash
 javac -d bin src/excecoes/*.java src/modelo/*.java src/repositorio/*.java src/util/*.java src/servico/*.java src/app/*.java
 ```
 
