@@ -1,0 +1,12 @@
+# Arquivos compilados pelo Java/Eclipse
+bin/
+*.class
+
+# Configurações locais do Eclipse
+.classpath
+.project
+.settings/
+
+# Arquivos temporários do sistema
+.DS_Store
+Thumbs.db
